@@ -1,11 +1,11 @@
 - [Home](./Home)
 - [Getting Started](./Getting-Started)
+- Tutorials
+  - [CheerpX for Flash](./Tutorial)
+  - [Native Bridge](./Bridge-Tutorial)
 - [How It Works](./How-It-Works)
 - Additional Features
   - [Chrome Extension](./Chrome-Extension)
   - [Native Bridge](./Native-Bridge)
-- Tutorials
-  - [CheerpX for Flash](./Tutorial)
-  - [Native Bridge](./Bridge-Tutorial)
 - [Frequently Asked Questions](./Frequently-Asked-Questions)
 - [Troubleshooting](./Troubleshooting)
