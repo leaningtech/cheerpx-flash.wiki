@@ -4,6 +4,8 @@
 
 CheerpX for Flash is a flash emulator that runs entirely within the browser tab via Javascript and WebAssembly. This allows users to run flash content with no modification to their browsers, and doesn't require any modification to the original flash source code to work. CheerpX for Flash is injected via a single line of Javascript.
 
+**Our latest release:** ![Latest version](https://img.shields.io/badge/2021--04--24-v23-green)
+
 [**Main project link**](https://leaningtech.com/cheerpx-for-flash)
 
 ## How does CheerpX for Flash work?
