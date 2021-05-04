@@ -112,27 +112,28 @@ The flags we need to add are:
 - `--experimental-wasm-return_call`
 - `--experimental-wasm-gc`
 - `--experimental-wasm-typed_funcref`
+- `--experimental-wasm-compilation-hints`
 
 There are a few ways to do this.
 
-- **Launch Chrome from the command line**. If you open Windows Powershell as an administator, the following command (which could need tweaking for your specific installation) should allow you to launch Chrome with the correct flags:
+- **Launch Chrome from the command line**. If you open Windows Powershell as an administrator, the following command (which could need tweaking for your specific installation) should allow you to launch Chrome with the correct flags:
 
-  `"C:\Program Files\Google\Chrome\Application\chrome.exe" --js-flags="--experimental-wasm-return_call --experimental-wasm-gc --experimental-wasm-typed_funcref"`
+  `"C:\Program Files\Google\Chrome\Application\chrome.exe" --js-flags="--experimental-wasm-return_call --experimental-wasm-gc --experimental-wasm-typed_funcref --experimental-wasm-compilation-hints"`
 
 - **Edit your shortcut to launch with flags**. You can also add the same flags to the shortcut directly, which should allow you to run the application as normal, except with flags applied. To do this, you need to:
 
-  - Exit any running-instance of Chrome.
-  - Right click on your "Chrome" shortcut.
+  - Exit any running instance of Chrome.
+  - Right-click on your "Chrome" shortcut.
   - Choose properties.
   - At the end of your "Target:" line add the command line flags.
   - With that example flag, it should look like below:
 
     `chrome.exe --experimental-wasm-return_call --experimental-wasm-gc --experimental-wasm-typed_funcref`
 
-  - Launch Chrome like normal with the shortcut.
+  - Launch Chrome as normal with the shortcut.
 
 For further information, take a look at the official [Chromium documentation](https://www.chromium.org/developers/how-tos/run-chromium-with-flags)
 
 # The end!
 
-Congratulations, you have successfully installed CheerpX for Flash, and added it to a HTML page. You can now view Flash content in a Flashless browser! For more information, please read our in-depth [Getting Started](./Getting-Started) page, or our [How It Works](./How-It-Works) page.
+Congratulations, you have successfully installed CheerpX for Flash, and added it to an HTML page. You can now view Flash content in a Flashless browser! For more information, please read our in-depth [Getting Started](./Getting-Started) page, or our [How It Works](./How-It-Works) page.
