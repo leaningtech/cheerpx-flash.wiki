@@ -103,7 +103,7 @@ Now, if we reload the page, we should see our flash content loading:
 
 If you are using a testing/development build of CheerpX for Flash, you may also need to launch your browser using optional WASM flags. This isn't necessary with production builds of CheerpX for Flash.
 
-# (Optional) Run Chrome with flags
+# (Testing releases only) Run Chrome with flags
 
 We add optional flags to our testing builds to ensure that if there are any compatibilty problems, CheerpX can give us better feedback for debugging.
 
