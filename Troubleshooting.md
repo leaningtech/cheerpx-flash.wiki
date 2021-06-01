@@ -25,7 +25,7 @@ IIS tends to give us the most trouble with CheerpX, due to its strict security p
 - Add the MIME Type for the other low-level files we provide (we normally recommend just adding the default extension which is typically just "." but if
   you would prefer to add it for each file type that can also be done) this should use the type "application/octet-stream".
 
-- Allow special characters to be escaped in file paths. This simply allows one of our files which contains ++ in the file name to be served. Take a look at [this article](https://helpx.adobe.com/uk/experience-manager/kb/CannotOpenAFileHavingSpecialCharactersInTheFilenameOnIIS.html.) from Adobe.
+- Allow special characters to be escaped in file paths. This simply allows one of our files which contains ++ in the file name to be served. Take a look at [this article](https://helpx.adobe.com/experience-manager/kb/CannotOpenAFileHavingSpecialCharactersInTheFilenameOnIIS.html) from Adobe.
 
 It should be noted that depending on your version of IIS, this may not be the way to fix your issues, although we have found that most customers hosting via IIS will have success once they make these changes.
 
