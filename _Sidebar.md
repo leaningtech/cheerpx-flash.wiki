@@ -7,5 +7,6 @@
 - Additional Features
   - [Chrome Extension](./Chrome-Extension)
   - [Native Bridge](./Native-Bridge)
+- [Changelog](./Changelog)
 - [Frequently Asked Questions](./Frequently-Asked-Questions)
 - [Troubleshooting](./Troubleshooting)
