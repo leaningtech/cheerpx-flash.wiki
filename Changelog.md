@@ -1,3 +1,17 @@
+Version 27 - June 30th, 2021:
+
+    * CheerpX core JIT performance improvements. 
+    * Bug fixes to font rendering.
+    * Bug fixes to the CheerpX scheduler.
+    * General bug fixes.
+
+Version 26 - June 14th, 2021:
+
+    * CheerpX core JIT performance improvements. 
+    * Improved compatibility and bug fixes for External Interface (Flash to JavaScript methods).
+    * Bug fixes to Flash to JavaScript property access.
+    * General bug fixes.
+
 Version 25 - June 7th, 2021:
 
     * CheerpX core JIT performance improvements.
