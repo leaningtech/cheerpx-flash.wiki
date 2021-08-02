@@ -10,7 +10,7 @@ Once you have the bridge downloaded, load it in to Docker using `docker load`.
 
 # Run the image
 
-Run the image while ensuring to mount the `ppfp/` volume to `/flash`. Depending on your machine, this could differ greatly, but for this tutorial we will run the container using the following run command:
+Run the image while ensuring to mount the `ppfp/` volume to `/flash`. The location of your hosted `ppfp/` folder can be directly referenced from where you are hosting CheerpX, or copied to another location for easier access. Depending on your machine, this could differ greatly, but for this tutorial, we will run the container using the following run command:
 
     docker run -p 28083:28083 --init --rm -v /mnt/c/xampp/htdocs/cheerpx/ppdeploy/ppfp/:/flash localhost/ppfp-deploy:v20210329
 
@@ -57,7 +57,9 @@ So our HTML from our tutorial would be updated to now look like:
 
 In scenarios where you are hosting the native bridge on an external server, make sure you point the bridgeURL to the correct location.
 
-Also, if the website is served through https (which it usually is), you should use a reverse proxy for the websocket and add https support there. In this case, change "ws://" into "wss://". For how to do it with nginx, take a look at the [NGINX docs](http://nginx.org/en/docs/http/websocket.html).
+In scenarios where you are injecting CheerpX on the page via the Chrome extension, find the ppInit() function within the inject.js file, and add the bridgeURL there, as necessary.
+
+Also, if the website is served through HTTPS (which it usually is), you should use a reverse proxy for the websocket and add https support there. In this case, change "ws://" into "wss://". For how to do it with nginx, take a look at the [NGINX docs](http://nginx.org/en/docs/http/websocket.html).
 
 # The End!
 
