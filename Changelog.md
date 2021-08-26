@@ -1,3 +1,11 @@
+Version 28 - August 26th, 2021:
+
+    * CheerpX core JIT performance improvements.
+    * Multiple bug fixes on JavaScript - Flash interoperability.
+    * Initial support for mouse wheel input.
+    * General bug fixes.
+    * General performance improvements.
+
 Version 27 - June 30th, 2021:
 
     * CheerpX core JIT performance improvements. 
