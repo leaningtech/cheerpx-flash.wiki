@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/How-It-Works]]
+
+***
+
+
 ## How CheerpX for Flash works
 
 CheerpX is designed to be simple. Our aim is to take as much complexity away from the customers and end user as possible, hence why end users don't need to do anything to use CheerpX for Flash.

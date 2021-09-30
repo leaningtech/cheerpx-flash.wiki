@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/Bridge-Tutorial]]
+
+***
+
+
 When CheerpX has a performance drop off too large for a customer, we will offer our Native Bridge extension. To read more about the Native Bridge, read our [feature page](./Native-Bridge).
 
 # Setup the image

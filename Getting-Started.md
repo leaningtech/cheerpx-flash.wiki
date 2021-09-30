@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/Getting-Started]]
+
+***
+
+
 This page will help you get started with CheerpX for Flash and give you a brief insight into how to run Flash content in a normal modern browser.
 
 To start, you need to have joined the Enterprise Evaluation Programme, or purchased a license for CheerpX to receive our releases. You should receive these via email each time we have a new release. If you want to enquire about the EEP feel free to [contact us](https://leaningtech.com/contact-us).

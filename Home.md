@@ -1,3 +1,11 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+***
+
+
 <p align="center"><img src="https://leaningtech.com/wp-content/uploads/2021/02/cheerpx_logo_whitebg-300x77.png" width="300"></p>
 
 **Latest release:** ![Latest version](https://img.shields.io/badge/2021--08--26-v28-green)

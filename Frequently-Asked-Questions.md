@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/Frequently-Asked-Questions]]
+
+***
+
+
 # CheerpX for Flash FAQs
 
 ## Which browsers/operating systems are supported by CheerpX for Flash?

@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/Tutorial]]
+
+***
+
+
 CheerpX is very easy to use, this tutorial will guide you step by step into hosting CheerpX on your own HTTP server, and integrating it onto a HTML page that is embedding some flash content.
 
 ## Prerequisites

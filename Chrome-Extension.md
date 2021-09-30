@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/Chrome-Extension]]
+
+***
+
+
 ## CheerpX for Flash - Chrome Extension
 
 In a small number of use cases, our customer could have the following scenario:

@@ -1,3 +1,13 @@
+We've Moved!
+------------
+
+The CheerpX For Flash Wiki has moved to [[https://docs.leaningtech.com/cheerpx-for-flash/]].
+
+Please view this page in its new location:  [[https://docs.leaningtech.com/cheerpx-for-flash/Changelog]]
+
+***
+
+
 Version 28 - August 26th, 2021:
 
     * CheerpX core JIT performance improvements.
